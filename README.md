@@ -13,9 +13,6 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 </div>
 
-<p align="center">
-  <img src="https://media.giphy.com/media/sULKEgDMX8LcI/giphy.gif" alt="Matrix Cyberpunk Animation" />
-</p>
 
 
 I'm a passionate programmer who turns ideas into code 💻  
@@ -31,21 +28,10 @@ Lover of creative ideas, smart solutions, and everything in between.
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
-## 🌐 Explore my bot
-- SussyCommentor - SussyCommentor is your comment generator discord bot that leaves randomly sus, funny, or creepy comments.
-
-## 🖥️ Have fun with... 
-- R.O.A.S.T - https://really-offensive-automated-sus-terminator.streamlit.app/
-- MoodMate - https://moodmate-your-real-companion.streamlit.app/
-
 ## 🎯 Fun Facts
 - 💡 I believe bugs are just features waiting to be understood.
 - 🤔 I think in loops, dream in functions, and eat semicolons for breakfast.
 - 🧠 My brain runs on `random.choice()`.
-
-## 📬 Let's Connect!
-
-![Discord](https://img.shields.io/badge/Discord-error_in.line32-7289DA?style=for-the-badge&logo=discord)
 
 
 
